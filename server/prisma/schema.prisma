@@ -1,0 +1,440 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Customer {
+  id                    String            @id @default(cuid())
+  customerCode          String            @unique
+  name                  String
+  businessNumber        String            @unique
+  industry              String
+  province              String
+  website               String?
+  logoUrl               String?
+  currency              String            @default("CAD")
+  language              String            @default("EN")
+  timezone              String            @default("America/Toronto")
+  notes                 String?
+  status                CustomerStatus    @default(PENDING_SETUP)
+  contactName           String
+  contactEmail          String
+  contactPhone          String
+  contactAlternateEmail String?
+  fax                   String?
+  billingLine1          String
+  billingLine2          String?
+  billingCity           String
+  billingProvince       String
+  billingPostal         String
+  billingCountry        String            @default("CA")
+  createdAt             DateTime          @default(now())
+  updatedAt             DateTime          @updatedAt
+  customerCarriers      CustomerCarrier[]
+
+  @@map("customers")
+}
+
+model Carrier {
+  id               String            @id @default(cuid())
+  carrierCode      String            @unique
+  name             String
+  scac             String?
+  country          String            @default("CA")
+  province         String?
+  website          String?
+  logoUrl          String?
+  contactName      String?
+  contactEmail     String?
+  contactPhone     String?
+  notes            String?
+  status           CarrierStatus     @default(ACTIVE)
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+  services         CarrierService[]
+  customerCarriers CustomerCarrier[]
+
+  @@map("carriers")
+}
+
+model CarrierService {
+  id                      String                   @id @default(cuid())
+  carrierId               String
+  serviceCode             String
+  serviceName             String
+  serviceType             ServiceType
+  transitDays             Int?
+  isActive                Boolean                  @default(true)
+  notes                   String?
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+  carrier                 Carrier                  @relation(fields: [carrierId], references: [id])
+  customerCarrierServices CustomerCarrierService[]
+
+  @@unique([carrierId, serviceCode])
+  @@map("carrier_services")
+}
+
+model CustomerCarrier {
+  id                      String                   @id @default(cuid())
+  customerId              String
+  carrierId               String
+  accountNumber           String?
+  isPreferred             Boolean                  @default(false)
+  notes                   String?
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+  customerCarrierServices CustomerCarrierService[]
+  carrier                 Carrier                  @relation(fields: [carrierId], references: [id])
+  customer                Customer                 @relation(fields: [customerId], references: [id])
+
+  @@unique([customerId, carrierId])
+  @@map("customer_carriers")
+}
+
+model CustomerCarrierService {
+  id                String          @id @default(cuid())
+  customerCarrierId String
+  carrierServiceId  String
+  isActive          Boolean         @default(true)
+  notes             String?
+  createdAt         DateTime        @default(now())
+  updatedAt         DateTime        @updatedAt
+  carrierService    CarrierService  @relation(fields: [carrierServiceId], references: [id])
+  customerCarrier   CustomerCarrier @relation(fields: [customerCarrierId], references: [id])
+
+  @@unique([customerCarrierId, carrierServiceId])
+  @@map("customer_carrier_services")
+}
+
+model User {
+  id          String   @id
+  email       String   @unique
+  displayName String?
+  orgType     OrgType  @default(INTERNAL)
+  role        String   @default("OWNER")
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("users")
+}
+
+model InvoiceMaster {
+  id                            String    @id @default(cuid())
+  sourceFileName                String?
+  importBatchId                 String?
+  rowNumber                     Int?
+  customerId                    String?
+  carrierId                     String?
+  tpmAccountName                String?
+  tpmAccountNumber              String?
+  customerName                  String?
+  customerCodeAccount           String?
+  carrierName                   String?
+  carrierCodeRaw                String?
+  carrierAccountNumber          String?
+  carrierServiceName            String?
+  invoiceDate                   DateTime? @db.Date
+  invoiceDueDate                DateTime? @db.Date
+  netDays                       Int?
+  paymentTerms                  String?
+  invoiceTypeCode               String?
+  totalItemCount                Int?
+  invoiceOpenAmount             Decimal?  @db.Decimal(14, 4)
+  invoiceTotalFreightCharge     Decimal?  @db.Decimal(14, 4)
+  invoiceTotalOtherCharges      Decimal?  @db.Decimal(14, 4)
+  invoiceTotalAdjustment        Decimal?  @db.Decimal(14, 4)
+  invoiceTotalPaidAmount        Decimal?  @db.Decimal(14, 4)
+  invoiceBillingCurrencyCode    String?
+  invoicePaymentCurrencyCode    String?
+  invoiceTotalChargeableWeight  Decimal?  @db.Decimal(12, 4)
+  invoiceTotalActualWeight      Decimal?  @db.Decimal(12, 4)
+  invoiceWeightUom              String?
+  invoiceTotalPieceCount        Int?
+  billToName                    String?
+  billToNameExtension           String?
+  billToAddress1                String?
+  billToAddress2                String?
+  billToCity                    String?
+  billToState                   String?
+  billToZip                     String?
+  billToCountryCode             String?
+  billToCustomerNumber          String?
+  billToAccountingControlData   String?
+  itemNumber                    String?
+  billToCode                    String?
+  itemOpenAmount                Decimal?  @db.Decimal(14, 4)
+  shipmentTotalOtherCharges     Decimal?  @db.Decimal(14, 4)
+  itemBillingCurrencyCode       String?
+  isoCurrencyCode               String?
+  exchangeRate                  Decimal?  @db.Decimal(12, 6)
+  nationalDiscountAmount        Decimal?  @db.Decimal(14, 4)
+  consolCode                    String?
+  consolRateMessageCode         String?
+  shipperName                   String?
+  shipperNameExtension          String?
+  shipperAddress1               String?
+  shipperAddress2               String?
+  shipperCity                   String?
+  shipperState                  String?
+  shipperZip                    String?
+  shipperCountryCode            String?
+  shipperNumber                 String?
+  shipperReferenceNumber        String?
+  sentBy                        String?
+  receiverName                  String?
+  receiverNameExtension         String?
+  receiverAddress1              String?
+  receiverAddress2              String?
+  receiverCity                  String?
+  receiverState                 String?
+  receiverZip                   String?
+  receiverCountryCode           String?
+  receiverNumber                String?
+  receiverReferenceNumber       String?
+  attentionOf                   String?
+  shipmentAccountingControlData String?
+  payerCustomerNumber           String?
+  consolToCustomerNumber        String?
+  pickupLocation                String?
+  originStationCode             String?
+  destinationStationCode        String?
+  pickupDate                    DateTime? @db.Date
+  pickupTime                    String?
+  deliveryDate                  DateTime? @db.Date
+  deliveryTime                  String?
+  receivedSignature             String?
+  delayReasonCode               String?
+  airbillTypeCode               String?
+  shipmentTypeCode              String?
+  serviceTypeCode               String?
+  dutiableShipmentCode          String?
+  serviceLevel                  String?
+  freightDescription            String?
+  packageType                   String?
+  chargeableWeight              Decimal?  @db.Decimal(12, 4)
+  actualWeight                  Decimal?  @db.Decimal(12, 4)
+  dimensionalWeight             Decimal?  @db.Decimal(12, 4)
+  shipmentWeightUom             String?
+  weightCode                    String?
+  shipmentVolume                Decimal?  @db.Decimal(12, 4)
+  shipmentVolumeUom             String?
+  pieceCount                    Int?
+  scale                         String?
+  priceZone                     String?
+  freightRate                   Decimal?  @db.Decimal(12, 6)
+  freightChargeAmount           Decimal?  @db.Decimal(14, 4)
+  valueAmount                   Decimal?  @db.Decimal(14, 4)
+  codAmount                     Decimal?  @db.Decimal(14, 4)
+  accessorial1Charge            Decimal?  @db.Decimal(14, 4)
+  accessorial1Code              String?
+  accessorial1Description       String?
+  accessorial2Charge            Decimal?  @db.Decimal(14, 4)
+  accessorial2Code              String?
+  accessorial2Description       String?
+  accessorial3Charge            Decimal?  @db.Decimal(14, 4)
+  accessorial3Code              String?
+  accessorial3Description       String?
+  accessorial4Charge            Decimal?  @db.Decimal(14, 4)
+  accessorial4Code              String?
+  accessorial4Description       String?
+  accessorial5Charge            Decimal?  @db.Decimal(14, 4)
+  accessorial5Code              String?
+  accessorial5Description       String?
+  accessorial6Charge            Decimal?  @db.Decimal(14, 4)
+  accessorial6Code              String?
+  accessorial6Description       String?
+  accessorial7Charge            Decimal?  @db.Decimal(14, 4)
+  accessorial7Code              String?
+  accessorial7Description       String?
+  accessorial8Charge            Decimal?  @db.Decimal(14, 4)
+  accessorial8Code              String?
+  accessorial8Description       String?
+  accessorial9Charge            Decimal?  @db.Decimal(14, 4)
+  accessorial9Code              String?
+  accessorial9Description       String?
+  accessorial10Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial10Code             String?
+  accessorial10Description      String?
+  accessorial11Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial11Code             String?
+  accessorial11Description      String?
+  accessorial12Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial12Code             String?
+  accessorial12Description      String?
+  accessorial13Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial13Code             String?
+  accessorial13Description      String?
+  accessorial14Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial14Code             String?
+  accessorial14Description      String?
+  accessorial15Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial15Code             String?
+  accessorial15Description      String?
+  accessorial16Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial16Code             String?
+  accessorial16Description      String?
+  accessorial17Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial17Code             String?
+  accessorial17Description      String?
+  accessorial18Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial18Code             String?
+  accessorial18Description      String?
+  accessorial19Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial19Code             String?
+  accessorial19Description      String?
+  accessorial20Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial20Code             String?
+  accessorial20Description      String?
+  accessorial21Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial21Code             String?
+  accessorial21Description      String?
+  accessorial22Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial22Code             String?
+  accessorial22Description      String?
+  accessorial23Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial23Code             String?
+  accessorial23Description      String?
+  accessorial24Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial24Code             String?
+  accessorial24Description      String?
+  accessorial25Charge           Decimal?  @db.Decimal(14, 4)
+  accessorial25Code             String?
+  accessorial25Description      String?
+  dim1Height                    Decimal?  @db.Decimal(10, 2)
+  dim1Length                    Decimal?  @db.Decimal(10, 2)
+  dim1Width                     Decimal?  @db.Decimal(10, 2)
+  dim1PieceCount                Int?
+  dim2Height                    Decimal?  @db.Decimal(10, 2)
+  dim2Length                    Decimal?  @db.Decimal(10, 2)
+  dim2Width                     Decimal?  @db.Decimal(10, 2)
+  dim2PieceCount                Int?
+  dim3Height                    Decimal?  @db.Decimal(10, 2)
+  dim3Length                    Decimal?  @db.Decimal(10, 2)
+  dim3Width                     Decimal?  @db.Decimal(10, 2)
+  dim3PieceCount                Int?
+  dim4Height                    Decimal?  @db.Decimal(10, 2)
+  dim4Length                    Decimal?  @db.Decimal(10, 2)
+  dim4Width                     Decimal?  @db.Decimal(10, 2)
+  dim4PieceCount                Int?
+  dimensionsUom                 String?
+  consolData1                   String?
+  consolData2                   String?
+  consolData3                   String?
+  consolData4                   String?
+  consolData5                   String?
+  consolData6                   String?
+  consolData7                   String?
+  consolData8                   String?
+  assesseeName                  String?
+  assesseeNameExtension         String?
+  assesseeAddress1              String?
+  assesseeAddress2              String?
+  assesseeCity                  String?
+  assesseeState                 String?
+  assesseeZip                   String?
+  assesseeCountryCode           String?
+  assesseeNumber                String?
+  contactName                   String?
+  feeAccountingControlData      String?
+  feeDate                       DateTime? @db.Date
+  feeTypeCode                   String?
+  feeDescription                String?
+  feeRate                       Decimal?  @db.Decimal(12, 6)
+  feeCalculationCode            String?
+  feeBasisAmount                Decimal?  @db.Decimal(14, 4)
+  feeBasisCount                 Int?
+  feeBeginningDate              DateTime? @db.Date
+  feeEndDate                    DateTime? @db.Date
+  feePeriod                     String?
+  feeText1                      String?
+  feeText2                      String?
+  feeText3                      String?
+  feeText4                      String?
+  feeText5                      String?
+  feeText6                      String?
+  feeText7                      String?
+  feeText8                      String?
+  feeText9                      String?
+  feeText10                     String?
+  feeText11                     String?
+  feeText12                     String?
+  feeText13                     String?
+  feeText14                     String?
+  feeText15                     String?
+  feeText16                     String?
+  feeText17                     String?
+  feeText18                     String?
+  feeText19                     String?
+  feeText20                     String?
+  itemTotalAdjustment           Decimal?  @db.Decimal(14, 4)
+  itemTotalPaidAmount           Decimal?  @db.Decimal(14, 4)
+  purchaseOrder                 String?
+  shipperReference              String?
+  consigneeReference            String?
+  createdAt                     DateTime  @default(now())
+  updatedAt                     DateTime  @updatedAt
+
+  @@index([customerId])
+  @@index([carrierId])
+  @@index([invoiceDate])
+  @@index([importBatchId])
+  @@map("invoice_master")
+}
+
+model LabelMapping {
+  id        String   @id @default(cuid())
+  labelName String
+  aliases   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("label_mappings")
+}
+
+model InvoiceUpload {
+  id         String   @id @default(cuid())
+  invoiceId  String?
+  customerId String?
+  carrierId  String?
+  fileName   String
+  rawData    Json
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([invoiceId])
+  @@index([customerId])
+  @@index([carrierId])
+  @@map("invoice_uploads")
+}
+
+enum CustomerStatus {
+  PENDING_SETUP
+  ACTIVE
+  INACTIVE
+}
+
+enum CarrierStatus {
+  ACTIVE
+  INACTIVE
+}
+
+enum ServiceType {
+  LTL
+  FTL
+  PARCEL
+  COURIER
+  INTERMODAL
+}
+
+enum OrgType {
+  INTERNAL
+  CLIENT
+}

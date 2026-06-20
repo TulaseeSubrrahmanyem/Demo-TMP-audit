@@ -1,0 +1,872 @@
+[
+  {
+    "countryName": "San Marino",
+    "countryCode": "SM",
+    "zone": "3"
+  },
+  {
+    "countryName": "Sao Tome And Principe",
+    "countryCode": "ST",
+    "zone": "14"
+  },
+  {
+    "countryName": "Saudi Arabia",
+    "countryCode": "SA",
+    "zone": "9"
+  },
+  {
+    "countryName": "Senegal",
+    "countryCode": "SN",
+    "zone": "14"
+  },
+  {
+    "countryName": "Serbia, Rep. Of",
+    "countryCode": "RS",
+    "zone": "5"
+  },
+  {
+    "countryName": "Seychelles",
+    "countryCode": "SC",
+    "zone": "14"
+  },
+  {
+    "countryName": "Sierra Leone",
+    "countryCode": "SL",
+    "zone": "14"
+  },
+  {
+    "countryName": "Singapore",
+    "countryCode": "SG",
+    "zone": "8"
+  },
+  {
+    "countryName": "Slovakia",
+    "countryCode": "SK",
+    "zone": "4"
+  },
+  {
+    "countryName": "Slovenia",
+    "countryCode": "SI",
+    "zone": "5"
+  },
+  {
+    "countryName": "Solomon Islands",
+    "countryCode": "SB",
+    "zone": "11"
+  },
+  {
+    "countryName": "Somalia Hargeisa",
+    "countryCode": "XS",
+    "zone": "14"
+  },
+  {
+    "countryName": "Somalia Mogadishu",
+    "countryCode": "SO",
+    "zone": "14"
+  },
+  {
+    "countryName": "South Africa",
+    "countryCode": "ZA",
+    "zone": "8"
+  },
+  {
+    "countryName": "South Sudan",
+    "countryCode": "SS",
+    "zone": "14"
+  },
+  {
+    "countryName": "Spain",
+    "countryCode": "ES",
+    "zone": "3"
+  },
+  {
+    "countryName": "Sri Lanka",
+    "countryCode": "LK",
+    "zone": "10"
+  },
+  {
+    "countryName": "St. Barthelemy",
+    "countryCode": "XY",
+    "zone": "13"
+  },
+  {
+    "countryName": "St. Eustatius",
+    "countryCode": "XE",
+    "zone": "13"
+  },
+  {
+    "countryName": "St. Kitts",
+    "countryCode": "KN",
+    "zone": "13"
+  },
+  {
+    "countryName": "St. Lucia",
+    "countryCode": "LC",
+    "zone": "13"
+  },
+  {
+    "countryName": "St. Maarten",
+    "countryCode": "XM",
+    "zone": "13"
+  },
+  {
+    "countryName": "St. Vincent",
+    "countryCode": "VC",
+    "zone": "13"
+  },
+  {
+    "countryName": "Sudan",
+    "countryCode": "SD",
+    "zone": "14"
+  },
+  {
+    "countryName": "Suriname",
+    "countryCode": "SR",
+    "zone": "12"
+  },
+  {
+    "countryName": "Sweden",
+    "countryCode": "SE",
+    "zone": "4"
+  },
+  {
+    "countryName": "Switzerland",
+    "countryCode": "CH",
+    "zone": "3"
+  },
+  {
+    "countryName": "Syria",
+    "countryCode": "SY",
+    "zone": "9"
+  },
+  {
+    "countryName": "Tahiti",
+    "countryCode": "PF",
+    "zone": "11"
+  },
+  {
+    "countryName": "Taiwan",
+    "countryCode": "TW",
+    "zone": "8"
+  },
+  {
+    "countryName": "Tajikistan",
+    "countryCode": "TJ",
+    "zone": "14"
+  },
+  {
+    "countryName": "Tanzania",
+    "countryCode": "TZ",
+    "zone": "14"
+  },
+  {
+    "countryName": "Thailand",
+    "countryCode": "TH",
+    "zone": "10"
+  },
+  {
+    "countryName": "Timor-Leste",
+    "countryCode": "TL",
+    "zone": "10"
+  },
+  {
+    "countryName": "Togo",
+    "countryCode": "TG",
+    "zone": "14"
+  },
+  {
+    "countryName": "Tonga",
+    "countryCode": "TO",
+    "zone": "11"
+  },
+  {
+    "countryName": "Trinidad And Tobago",
+    "countryCode": "TT",
+    "zone": "13"
+  },
+  {
+    "countryName": "Tunisia",
+    "countryCode": "TN",
+    "zone": "14"
+  },
+  {
+    "countryName": "Turkey",
+    "countryCode": "TR",
+    "zone": "5"
+  },
+  {
+    "countryName": "Turkmenistan",
+    "countryCode": "TM",
+    "zone": "14"
+  },
+  {
+    "countryName": "Turks & Caicos",
+    "countryCode": "TC",
+    "zone": "13"
+  },
+  {
+    "countryName": "Tuvalu",
+    "countryCode": "TV",
+    "zone": "11"
+  },
+  {
+    "countryName": "USA",
+    "countryCode": "US",
+    "zone": "1"
+  },
+  {
+    "countryName": "Uganda",
+    "countryCode": "UG",
+    "zone": "14"
+  },
+  {
+    "countryName": "Ukraine",
+    "countryCode": "UA",
+    "zone": "5"
+  },
+  {
+    "countryName": "United Arab Emirates",
+    "countryCode": "AE",
+    "zone": "9"
+  },
+  {
+    "countryName": "United Kingdom",
+    "countryCode": "GB",
+    "zone": "3"
+  },
+  {
+    "countryName": "Uruguay",
+    "countryCode": "UY",
+    "zone": "12"
+  },
+  {
+    "countryName": "Uzbekistan",
+    "countryCode": "UZ",
+    "zone": "14"
+  },
+  {
+    "countryName": "Vanuatu",
+    "countryCode": "VU",
+    "zone": "11"
+  },
+  {
+    "countryName": "Vatican City",
+    "countryCode": "VA",
+    "zone": "3"
+  },
+  {
+    "countryName": "Venezuela",
+    "countryCode": "VE",
+    "zone": "12"
+  },
+  {
+    "countryName": "Vietnam",
+    "countryCode": "VN",
+    "zone": "10"
+  },
+  {
+    "countryName": "Virgin Islands-British",
+    "countryCode": "VG",
+    "zone": "13"
+  },
+  {
+    "countryName": "Virgin Islands-US",
+    "countryCode": "VI",
+    "zone": "13"
+  },
+  {
+    "countryName": "Yemen, Rep. Of",
+    "countryCode": "YE",
+    "zone": "9"
+  },
+  {
+    "countryName": "Zambia",
+    "countryCode": "ZM",
+    "zone": "14"
+  },
+  {
+    "countryName": "Zimbabwe",
+    "countryCode": "ZW",
+    "zone": "14"
+  },
+  {
+    "countryName": "San Marino",
+    "countryCode": "SM",
+    "zone": "3"
+  },
+  {
+    "countryName": "Sao Tome And Principe",
+    "countryCode": "ST",
+    "zone": "14"
+  },
+  {
+    "countryName": "Saudi Arabia",
+    "countryCode": "SA",
+    "zone": "9"
+  },
+  {
+    "countryName": "Senegal",
+    "countryCode": "SN",
+    "zone": "14"
+  },
+  {
+    "countryName": "Serbia, Rep. Of",
+    "countryCode": "RS",
+    "zone": "5"
+  },
+  {
+    "countryName": "Seychelles",
+    "countryCode": "SC",
+    "zone": "14"
+  },
+  {
+    "countryName": "Sierra Leone",
+    "countryCode": "SL",
+    "zone": "14"
+  },
+  {
+    "countryName": "Singapore",
+    "countryCode": "SG",
+    "zone": "8"
+  },
+  {
+    "countryName": "Slovakia",
+    "countryCode": "SK",
+    "zone": "4"
+  },
+  {
+    "countryName": "Slovenia",
+    "countryCode": "SI",
+    "zone": "5"
+  },
+  {
+    "countryName": "Solomon Islands",
+    "countryCode": "SB",
+    "zone": "11"
+  },
+  {
+    "countryName": "Somalia Hargeisa",
+    "countryCode": "XS",
+    "zone": "14"
+  },
+  {
+    "countryName": "Somalia Mogadishu",
+    "countryCode": "SO",
+    "zone": "14"
+  },
+  {
+    "countryName": "South Africa",
+    "countryCode": "ZA",
+    "zone": "8"
+  },
+  {
+    "countryName": "South Sudan",
+    "countryCode": "SS",
+    "zone": "14"
+  },
+  {
+    "countryName": "Spain",
+    "countryCode": "ES",
+    "zone": "3"
+  },
+  {
+    "countryName": "Sri Lanka",
+    "countryCode": "LK",
+    "zone": "10"
+  },
+  {
+    "countryName": "St. Barthelemy",
+    "countryCode": "XY",
+    "zone": "13"
+  },
+  {
+    "countryName": "St. Eustatius",
+    "countryCode": "XE",
+    "zone": "13"
+  },
+  {
+    "countryName": "St. Kitts",
+    "countryCode": "KN",
+    "zone": "13"
+  },
+  {
+    "countryName": "St. Lucia",
+    "countryCode": "LC",
+    "zone": "13"
+  },
+  {
+    "countryName": "St. Maarten",
+    "countryCode": "XM",
+    "zone": "13"
+  },
+  {
+    "countryName": "St. Vincent",
+    "countryCode": "VC",
+    "zone": "13"
+  },
+  {
+    "countryName": "Sudan",
+    "countryCode": "SD",
+    "zone": "14"
+  },
+  {
+    "countryName": "Suriname",
+    "countryCode": "SR",
+    "zone": "12"
+  },
+  {
+    "countryName": "Sweden",
+    "countryCode": "SE",
+    "zone": "4"
+  },
+  {
+    "countryName": "Switzerland",
+    "countryCode": "CH",
+    "zone": "3"
+  },
+  {
+    "countryName": "Syria",
+    "countryCode": "SY",
+    "zone": "9"
+  },
+  {
+    "countryName": "Tahiti",
+    "countryCode": "PF",
+    "zone": "11"
+  },
+  {
+    "countryName": "Taiwan",
+    "countryCode": "TW",
+    "zone": "8"
+  },
+  {
+    "countryName": "Tajikistan",
+    "countryCode": "TJ",
+    "zone": "14"
+  },
+  {
+    "countryName": "Tanzania",
+    "countryCode": "TZ",
+    "zone": "14"
+  },
+  {
+    "countryName": "Thailand",
+    "countryCode": "TH",
+    "zone": "10"
+  },
+  {
+    "countryName": "Timor-Leste",
+    "countryCode": "TL",
+    "zone": "10"
+  },
+  {
+    "countryName": "Togo",
+    "countryCode": "TG",
+    "zone": "14"
+  },
+  {
+    "countryName": "Tonga",
+    "countryCode": "TO",
+    "zone": "11"
+  },
+  {
+    "countryName": "Trinidad And Tobago",
+    "countryCode": "TT",
+    "zone": "13"
+  },
+  {
+    "countryName": "Tunisia",
+    "countryCode": "TN",
+    "zone": "14"
+  },
+  {
+    "countryName": "Turkey",
+    "countryCode": "TR",
+    "zone": "5"
+  },
+  {
+    "countryName": "Turkmenistan",
+    "countryCode": "TM",
+    "zone": "14"
+  },
+  {
+    "countryName": "Turks & Caicos",
+    "countryCode": "TC",
+    "zone": "13"
+  },
+  {
+    "countryName": "Tuvalu",
+    "countryCode": "TV",
+    "zone": "11"
+  },
+  {
+    "countryName": "USA",
+    "countryCode": "US",
+    "zone": "1"
+  },
+  {
+    "countryName": "Uganda",
+    "countryCode": "UG",
+    "zone": "14"
+  },
+  {
+    "countryName": "Ukraine",
+    "countryCode": "UA",
+    "zone": "5"
+  },
+  {
+    "countryName": "United Arab Emirates",
+    "countryCode": "AE",
+    "zone": "9"
+  },
+  {
+    "countryName": "United Kingdom",
+    "countryCode": "GB",
+    "zone": "3"
+  },
+  {
+    "countryName": "Uruguay",
+    "countryCode": "UY",
+    "zone": "12"
+  },
+  {
+    "countryName": "Uzbekistan",
+    "countryCode": "UZ",
+    "zone": "14"
+  },
+  {
+    "countryName": "Vanuatu",
+    "countryCode": "VU",
+    "zone": "11"
+  },
+  {
+    "countryName": "Vatican City",
+    "countryCode": "VA",
+    "zone": "3"
+  },
+  {
+    "countryName": "Venezuela",
+    "countryCode": "VE",
+    "zone": "12"
+  },
+  {
+    "countryName": "Vietnam",
+    "countryCode": "VN",
+    "zone": "10"
+  },
+  {
+    "countryName": "Virgin Islands-British",
+    "countryCode": "VG",
+    "zone": "13"
+  },
+  {
+    "countryName": "Virgin Islands-US",
+    "countryCode": "VI",
+    "zone": "13"
+  },
+  {
+    "countryName": "Yemen, Rep. Of",
+    "countryCode": "YE",
+    "zone": "9"
+  },
+  {
+    "countryName": "Zambia",
+    "countryCode": "ZM",
+    "zone": "14"
+  },
+  {
+    "countryName": "Zimbabwe",
+    "countryCode": "ZW",
+    "zone": "14"
+  },
+  {
+    "countryName": "San Marino",
+    "countryCode": "SM",
+    "zone": "EU1"
+  },
+  {
+    "countryName": "Sao Tome And Principe",
+    "countryCode": "ST",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Saudi Arabia",
+    "countryCode": "SA",
+    "zone": "MA1"
+  },
+  {
+    "countryName": "Senegal",
+    "countryCode": "SN",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Serbia, Rep. Of",
+    "countryCode": "RS",
+    "zone": "EU3"
+  },
+  {
+    "countryName": "Seychelles",
+    "countryCode": "SC",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Sierra Leone",
+    "countryCode": "SL",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Singapore",
+    "countryCode": "SG",
+    "zone": "AP1"
+  },
+  {
+    "countryName": "Slovakia",
+    "countryCode": "SK",
+    "zone": "EU2"
+  },
+  {
+    "countryName": "Slovenia",
+    "countryCode": "SI",
+    "zone": "EU2"
+  },
+  {
+    "countryName": "Solomon Islands",
+    "countryCode": "SB",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Somalia Hargeisa",
+    "countryCode": "XS",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Somalia Mogadishu",
+    "countryCode": "SO",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "South Africa",
+    "countryCode": "ZA",
+    "zone": "MA1"
+  },
+  {
+    "countryName": "South Sudan",
+    "countryCode": "SS",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Spain",
+    "countryCode": "ES",
+    "zone": "EU1"
+  },
+  {
+    "countryName": "Sri Lanka",
+    "countryCode": "LK",
+    "zone": "AP2"
+  },
+  {
+    "countryName": "St. Barthelemy",
+    "countryCode": "XY",
+    "zone": "AM2"
+  },
+  {
+    "countryName": "St. Eustatius",
+    "countryCode": "XE",
+    "zone": "AM2"
+  },
+  {
+    "countryName": "St. Kitts",
+    "countryCode": "KN",
+    "zone": "AM2"
+  },
+  {
+    "countryName": "St. Lucia",
+    "countryCode": "LC",
+    "zone": "AM2"
+  },
+  {
+    "countryName": "St. Maarten",
+    "countryCode": "XM",
+    "zone": "AM2"
+  },
+  {
+    "countryName": "St. Vincent",
+    "countryCode": "VC",
+    "zone": "AM2"
+  },
+  {
+    "countryName": "Sudan",
+    "countryCode": "SD",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Suriname",
+    "countryCode": "SR",
+    "zone": "AM3"
+  },
+  {
+    "countryName": "Sweden",
+    "countryCode": "SE",
+    "zone": "EU2"
+  },
+  {
+    "countryName": "Switzerland",
+    "countryCode": "CH",
+    "zone": "EU3"
+  },
+  {
+    "countryName": "Syria",
+    "countryCode": "SY",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Tahiti",
+    "countryCode": "PF",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Taiwan",
+    "countryCode": "TW",
+    "zone": "AP1"
+  },
+  {
+    "countryName": "Tajikistan",
+    "countryCode": "TJ",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Tanzania",
+    "countryCode": "TZ",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Thailand",
+    "countryCode": "TH",
+    "zone": "AP1"
+  },
+  {
+    "countryName": "Timor-Leste",
+    "countryCode": "TL",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Togo",
+    "countryCode": "TG",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Tonga",
+    "countryCode": "TO",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Trinidad And Tobago",
+    "countryCode": "TT",
+    "zone": "AM2"
+  },
+  {
+    "countryName": "Tunisia",
+    "countryCode": "TN",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Turkey",
+    "countryCode": "TR",
+    "zone": "EU3"
+  },
+  {
+    "countryName": "Turkmenistan",
+    "countryCode": "TM",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Turks & Caicos",
+    "countryCode": "TC",
+    "zone": "AM2"
+  },
+  {
+    "countryName": "Tuvalu",
+    "countryCode": "TV",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "USA",
+    "countryCode": "US",
+    "zone": "AM1"
+  },
+  {
+    "countryName": "Uganda",
+    "countryCode": "UG",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Ukraine",
+    "countryCode": "UA",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "United Arab Emirates",
+    "countryCode": "AE",
+    "zone": "MA1"
+  },
+  {
+    "countryName": "United Kingdom",
+    "countryCode": "GB",
+    "zone": "EU2"
+  },
+  {
+    "countryName": "Uruguay",
+    "countryCode": "UY",
+    "zone": "AM3"
+  },
+  {
+    "countryName": "Uzbekistan",
+    "countryCode": "UZ",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Vanuatu",
+    "countryCode": "VU",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Vatican City",
+    "countryCode": "VA",
+    "zone": "EU1"
+  },
+  {
+    "countryName": "Venezuela",
+    "countryCode": "VE",
+    "zone": "AM3"
+  },
+  {
+    "countryName": "Vietnam",
+    "countryCode": "VN",
+    "zone": "AP2"
+  },
+  {
+    "countryName": "Virgin Islands-British",
+    "countryCode": "VG",
+    "zone": "AM2"
+  },
+  {
+    "countryName": "Virgin Islands-US",
+    "countryCode": "VI",
+    "zone": "AM2"
+  },
+  {
+    "countryName": "Yemen, Rep. Of",
+    "countryCode": "YE",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Zambia",
+    "countryCode": "ZM",
+    "zone": "ROW"
+  },
+  {
+    "countryName": "Zimbabwe",
+    "countryCode": "ZW",
+    "zone": "ROW"
+  }
+]

@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * THEME — maps CSS variable tokens → Tailwind utility classes
+ *
+ * Rule: change a value HERE (in :root below) and it updates everywhere.
+ * Never hardcode a color, radius, or shadow in a component file.
+ *
+ * Usage in JSX:
+ *   bg-primary        text-foreground      border-border
+ *   bg-card           text-muted-foreground  bg-destructive
+ *   bg-sidebar        text-sidebar-foreground
+ *   bg-success        bg-warning
+ * ───────────────────────────────────────────────────────────────────────────── */
+@theme inline {
+  /* Core surfaces */
+  --color-background:               hsl(var(--background));
+  --color-foreground:               hsl(var(--foreground));
+  --color-card:                     hsl(var(--card));
+  --color-card-foreground:          hsl(var(--card-foreground));
+  --color-popover:                  hsl(var(--popover));
+  --color-popover-foreground:       hsl(var(--popover-foreground));
+
+  /* Brand */
+  --color-primary:                  hsl(var(--primary));
+  --color-primary-dark:             hsl(var(--primary-dark));
+  --color-primary-foreground:       hsl(var(--primary-foreground));
+
+  /* Button */
+  --color-button:                   hsl(var(--button));
+  --color-button-foreground:        hsl(var(--button-foreground));
+
+  /* Neutral surfaces */
+  --color-secondary:                hsl(var(--secondary));
+  --color-secondary-foreground:     hsl(var(--secondary-foreground));
+  --color-muted:                    hsl(var(--muted));
+  --color-muted-foreground:         hsl(var(--muted-foreground));
+  --color-accent:                   hsl(var(--accent));
+  --color-accent-foreground:        hsl(var(--accent-foreground));
+
+  /* State */
+  --color-destructive:              hsl(var(--destructive));
+  --color-destructive-foreground:   hsl(var(--destructive-foreground));
+  --color-success:                  hsl(var(--success));
+  --color-success-foreground:       hsl(var(--success-foreground));
+  --color-warning:                  hsl(var(--warning));
+  --color-warning-foreground:       hsl(var(--warning-foreground));
+
+  /* Form chrome */
+  --color-border:                   hsl(var(--border));
+  --color-input:                    hsl(var(--input));
+  --color-ring:                     hsl(var(--ring));
+
+  /* Sidebar (dark panel) */
+  --color-sidebar:                  hsl(var(--sidebar));
+  --color-sidebar-foreground:       hsl(var(--sidebar-foreground));
+  --color-sidebar-border:           hsl(var(--sidebar-border));
+  --color-sidebar-accent:           hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-muted:            hsl(var(--sidebar-muted));
+
+  /* Border radius scale */
+  --radius-sm:  calc(var(--radius) - 4px);   /* 4px  */
+  --radius-md:  calc(var(--radius) - 2px);   /* 6px  */
+  --radius-lg:  var(--radius);               /* 8px  */
+  --radius-xl:  calc(var(--radius) + 4px);   /* 12px */
+  --radius-2xl: calc(var(--radius) + 8px);   /* 16px */
+  --radius-full: 9999px;
+
+  /* Layout constants */
+  --width-sidebar: 240px;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * TOKENS — single source of truth
+ *
+ * All values are HSL components without hsl() wrapper so Tailwind opacity
+ * modifiers work: e.g. bg-primary/50 produces background: hsl(var(--primary) / 0.5)
+ *
+ * Brand: #FF6D2A orange (19 100% 58%) + #070707 near-black (20 10% 3%)
+ * To rebrand: update --primary and --primary-dark only. Everything else follows.
+ * ───────────────────────────────────────────────────────────────────────────── */
+:root {
+  /* ── Surfaces ─────────────────────────────────────────────────────────────── */
+  --background:               24 20% 97%;     /* warm off-white — body */
+  --foreground:               20 10% 10%;     /* warm near-black — logo black family */
+
+  --card:                     0 0% 100%;      /* crisp white card surfaces */
+  --card-foreground:          20 10% 10%;
+
+  --popover:                  0 0% 100%;
+  --popover-foreground:       20 10% 10%;
+
+  /* ── Brand ────────────────────────────────────────────────────────────────── */
+  --primary:                  19 100% 58%;    /* #FF6D2A  Triangle PM orange */
+  --primary-dark:             19 100% 45%;    /* darker shade — auth gradient / hover */
+  --primary-foreground:       0 0% 100%;
+
+  /* ── Button ───────────────────────────────────────────────────────────────── */
+  --button:                   20 10% 3%;      /* #070707  near-black */
+  --button-foreground:        0 0% 100%;
+
+  /* ── Neutral surfaces ─────────────────────────────────────────────────────── */
+  --secondary:                24 15% 94%;     /* warm light grey */
+  --secondary-foreground:     20 10% 20%;
+
+  --muted:                    24 15% 94%;
+  --muted-foreground:         20 7% 45%;      /* warm medium grey */
+
+  --accent:                   19 100% 58%;    /* same as primary — intentional */
+  --accent-foreground:        0 0% 100%;
+
+  /* ── State colours ────────────────────────────────────────────────────────── */
+  --destructive:              0 72% 51%;      /* red */
+  --destructive-foreground:   0 0% 100%;
+
+  --success:                  142 58% 40%;    /* green */
+  --success-foreground:       0 0% 100%;
+
+  --warning:                  38 95% 48%;     /* amber — visually distinct from brand orange */
+  --warning-foreground:       0 0% 100%;
+
+  /* ── Form chrome ──────────────────────────────────────────────────────────── */
+  --border:                   24 12% 88%;     /* warm light border */
+  --input:                    24 12% 88%;
+  --ring:                     19 100% 58%;    /* focus ring = brand orange */
+
+  /* ── Base radius ──────────────────────────────────────────────────────────── */
+  --radius: 0.5rem;                           /* 8px — adjust once to restyle entire app */
+
+  /* ── Sidebar (dark panel) ─────────────────────────────────────────────────── */
+  --sidebar:                  20 10% 8%;      /* near-black — anchored to logo #070707 */
+  --sidebar-foreground:       24 6% 58%;      /* warm muted text */
+  --sidebar-border:           20 8% 14%;      /* subtle separator */
+  --sidebar-accent:           19 100% 58%;    /* orange active state */
+  --sidebar-accent-foreground: 0 0% 100%;
+  --sidebar-muted:            20 6% 35%;      /* section labels */
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * BASE LAYER — applied to every element
+ * ───────────────────────────────────────────────────────────────────────────── */
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}

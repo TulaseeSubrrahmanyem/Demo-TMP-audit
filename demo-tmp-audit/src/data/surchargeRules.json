@@ -1,0 +1,895 @@
+[
+  {
+    "Name": "DUTY TAX PAID",
+    "Description": "On Customer’s request, DHL clears the shipment at destination and arranges for the applicable import duties, taxes and regulatory charges to be invoiced to a specified DHL account at origin or third country, rather than the receiver of the shipment being billed at destination.",
+    "Price Mechanism": "% of fiscal charges",
+    "Net Charge": "2.00 % with minimum of 7.80 CAD",
+    "Products Applicable": "All Products"
+  },
+  {
+    "Name": "NEUTRAL DELIVERY",
+    "Description": "An optional delivery service, allowing the shipper or importer to maintain confidentiality over the declared value of the goods. The delivery facility ensures any shipment documentation that might reveal the value of the goods has been removed before delivery.",
+    "Price Mechanism": "",
+    "Net Charge": "50.00% off prevailing charge",
+    "Products Applicable": "All Products"
+  },
+  {
+    "Name": "SURCHARGES",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "",
+    "Products Applicable": ""
+  },
+  {
+    "Name": "Name",
+    "Description": "Description",
+    "Price Mechanism": "Price Mechanism",
+    "Net Charge": "Net Charge",
+    "Products Applicable": "Products Applicable"
+  },
+  {
+    "Name": "FUEL SURCHARGE",
+    "Description": "The jet fuel surcharge will be based on the daily average spot prices for US Gulf Coast (USGC) kerosene-type jet fuel, as reported by the U.S. Department of Energy between 3rd week release of prior month to 3rd week release of actual month. The diesel fuel surcharge will be based on the daily average spot prices for US Gulf Coast (USGC) Ultra-Low-Sulfur No. 2 Diesel Fuel, as reported by the U.S. Department of Energy between 3rd week release of prior month to 3rd week release of actual month. For example, the daily average price for fuel from 18th of April to 15th of May is used to determine the applicable surcharge in June. The fuel surcharge applies to transportation charges on all services and to the following surcharges (where applicable): Dedicated Delivery, Dedicated Pickup, Demand Surcharge, Elevated Risk, Emergency Situation, Non-Conveyable Piece, Non-Stackable Pallet, Oversize Piece, Overweight Piece, Residential Address, Remote Area Delivery, Remote Area Pickup, Saturday Delivery, Saturday Pickup. DHL reserves the right to change the fuel surcharge index and table with or without notice. Both the amount and duration of the surcharge will be determined at DHL's sole discretion.",
+    "Price Mechanism": "",
+    "Net Charge": "50.00% off prevailing charge",
+    "Products Applicable": "All Products"
+  },
+  {
+    "Name": "REMOTE AREA PICKUP",
+    "Description": "A surcharge is applied when the pickup location is remote and the transport charges are being billed to the account holder at destination or a third country.",
+    "Price Mechanism": "",
+    "Net Charge": "89.00% off prevailing charge",
+    "Products Applicable": "All Products"
+  },
+  {
+    "Name": "REMOTE AREA DELIVERY",
+    "Description": "DHL applies a surcharge per shipment when the delivery destination location is remote. Remote is defined as distant islands and highlands, a postal code, suburb or town that is difficult, inaccessible or infrequently served.",
+    "Price Mechanism": "",
+    "Net Charge": "89.00% off prevailing charge",
+    "Products Applicable": "All Products"
+  },
+  {
+    "Name": "VOLUMETRIC WEIGHT",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "",
+    "Products Applicable": ""
+  },
+  {
+    "Name": "Name",
+    "Description": "Description",
+    "Price Mechanism": "Volumetric Weight Divisor",
+    "Net Charge": "",
+    "Products Applicable": ""
+  },
+  {
+    "Name": "VOLUMETRIC WEIGHT",
+    "Description": "Standard Conversion Factor for obtaining volumetric weight. Length x Width x Height (cm3) / Standard Conversion Factor = Volumetric Weight (kg)",
+    "Price Mechanism": "139 (LB)",
+    "Net Charge": "",
+    "Products Applicable": ""
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "5,000 (KG)",
+    "Net Charge": "",
+    "Products Applicable": ""
+  },
+  {
+    "Name": "PID code/name: CAD01LDFZ/FSG America_AM TRB_20250801",
+    "Description": "",
+    "Price Mechanism": "Ratecard as of: 06-Jan-2026",
+    "Net Charge": "",
+    "Products Applicable": ""
+  },
+  {
+    "Name": "Activation ID: CA100305848-2200676520",
+    "Description": "",
+    "Price Mechanism": "TimeStamp/Version: 06-Jan-2026 14:26:30",
+    "Net Charge": "",
+    "Products Applicable": ""
+  },
+  {
+    "Name": "SATURDAY DELIVERY",
+    "Description": "On shipper's request, delivery of a shipment up to 250kg and pieces up to 25kg in the destination country on a Saturday, to selected postal/zip code areas that have the capability, in countries where Saturday is not a normal working day.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "25.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "SATURDAY PICKUP",
+    "Description": "At shipper's request, the origin country will pick up shipments up to 300 kg or pieces up to 30 kg on a Saturday. The service is available to selected service areas that  perform pick ups on Saturdays in addition to the normal operating schedule Monday-Friday.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "25.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "GOGREEN PLUS - CARBON REDUCED",
+    "Description": "At customer request, DHL will reduce (inset) CO2 emissions from air transport through the purchase of Sustainable Aviation Fuel (SAF). The applicable charges are variable by weight and destination and billed per shipment (Time Definite International). The process is audited annually by SGS (Société Générale de Surveillance) to ensure compliance to regulations and standards.",
+    "Price Mechanism": "rate per kg/lb",
+    "Net Charge": "0.81 CAD",
+    "Products Applicable": "EXPRESS BREAKBULK (export), MEDICAL EXPRESS (export), EXPRESS WORLDWIDE, EXPRESS ENVELOPE, EXPRESS 9:00, EXPRESS 10:30, EXPRESS 12:00",
+    "Origin Applicable": "All",
+    "Destination Applicable": "AU, BD, BN, BT, CK, CN, FJ, HK, ID, IN, JP, KH, KI, KP, KR, LA, LK, MM, MN, MO, MV, MY, NC, NP, NR, NU, NZ, PF, PG, PH, PK, SB, SG, TH, TL, TO, TV, TW, VN, VU, WS"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.43 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "AD, AL, AM, AT, AZ, BA, BE, BG, BY, CH, CY, CZ, DE, DK, EE, ES, FI, FK, FO, FR, GB, GE, GG, GI, GL, GR, HR, HU, IC, IE, IL, IS, IT, JE, KG, KV, KZ, LI, LT, LU, LV, MC, MD, ME, MK, MT, NL, NO, PL, PT, RO, RS, RU, SE, SI, SK, SM, TJ, TM, TR, UA, UZ, VA"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.35 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "AG, AI, AR, AS, AW, BB, BM, BO, BR, BS, BZ, CA, CL, CO, CR, CU, DM, DO, EC, FM, GD, GF, GP, GT, GU, GY, HN, HT, JM, KN, KY, LC, MH, MP, MQ, MS, MX, NI, PA, PE, PR, PW, PY, SR, SV, TC, TT, US, UY, VC, VE, VG, VI, XB, XC, XE, XM, XN, XY"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.69 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "All other"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.46 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "AU, BD, BN, BT, CK, CN, FJ, HK, ID, IN, JP, KH, KI, KP, KR, LA, LK, MM, MN, MO, MV, MY, NC, NP, NR, NU, NZ, PF, PG, PH, PK, SB, SG, TH, TL, TO, TV, TW, VN, VU, WS",
+    "Destination Applicable": "AU, BD, BN, BT, CK, CN, FJ, HK, ID, IN, JP, KH, KI, KP, KR, LA, LK, MM, MN, MO, MV, MY, NC, NP, NR, NU, NZ, PF, PG, PH, PK, SB, SG, TH, TL, TO, TV, TW, VN, VU, WS"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.82 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "AD, AL, AM, AT, AZ, BA, BE, BG, BY, CH, CY, CZ, DE, DK, EE, ES, FI, FK, FO, FR, GB, GE, GG, GI, GL, GR, HR, HU, IC, IE, IL, IS, IT, JE, KG, KV, KZ, LI, LT, LU, LV, MC, MD, ME, MK, MT, NL, NO, PL, PT, RO, RS, RU, SE, SI, SK, SM, TJ, TM, TR, UA, UZ, VA"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "1.06 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "AG, AI, AR, AS, AW, BB, BM, BO, BR, BS, BZ, CA, CL, CO, CR, CU, DM, DO, EC, FM, GD, GF, GP, GT, GU, GY, HN, HT, JM, KN, KY, LC, MH, MP, MQ, MS, MX, NI, PA, PE, PR, PW, PY, SR, SV, TC, TT, US, UY, VC, VE, VG, VI, XB, XC, XE, XM, XN, XY"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.94 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "All other"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "1.06 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "AD, AL, AM, AT, AZ, BA, BE, BG, BY, CH, CY, CZ, DE, DK, EE, ES, FI, FK, FO, FR, GB, GE, GG, GI, GL, GR, HR, HU, IC, IE, IL, IS, IT, JE, KG, KV, KZ, LI, LT, LU, LV, MC, MD, ME, MK, MT, NL, NO, PL, PT, RO, RS, RU, SE, SI, SK, SM, TJ, TM, TR, UA, UZ, VA",
+    "Destination Applicable": "AU, BD, BN, BT, CK, CN, FJ, HK, ID, IN, JP, KH, KI, KP, KR, LA, LK, MM, MN, MO, MV, MY, NC, NP, NR, NU, NZ, PF, PG, PH, PK, SB, SG, TH, TL, TO, TV, TW, VN, VU, WS"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.26 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "AD, AL, AM, AT, AZ, BA, BE, BG, BY, CH, CY, CZ, DE, DK, EE, ES, FI, FK, FO, FR, GB, GE, GG, GI, GL, GR, HR, HU, IC, IE, IL, IS, IT, JE, KG, KV, KZ, LI, LT, LU, LV, MC, MD, ME, MK, MT, NL, NO, PL, PT, RO, RS, RU, SE, SI, SK, SM, TJ, TM, TR, UA, UZ, VA"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.90 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "AG, AI, AR, AS, AW, BB, BM, BO, BR, BS, BZ, CA, CL, CO, CR, CU, DM, DO, EC, FM, GD, GF, GP, GT, GU, GY, HN, HT, JM, KN, KY, LC, MH, MP, MQ, MS, MX, NI, PA, PE, PR, PW, PY, SR, SV, TC, TT, US, UY, VC, VE, VG, VI, XB, XC, XE, XM, XN, XY"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.66 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "All other"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "1.62 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "AG, AI, AR, AS, AW, BB, BM, BO, BR, BS, BZ, CA, CL, CO, CR, CU, DM, DO, EC, FM, GD, GF, GP, GT, GU, GY, HN, HT, JM, KN, KY, LC, MH, MP, MQ, MS, MX, NI, PA, PE, PR, PW, PY, SR, SV, TC, TT, US, UY, VC, VE, VG, VI, XB, XC, XE, XM, XN, XY",
+    "Destination Applicable": "AU, BD, BN, BT, CK, CN, FJ, HK, ID, IN, JP, KH, KI, KP, KR, LA, LK, MM, MN, MO, MV, MY, NC, NP, NR, NU, NZ, PF, PG, PH, PK, SB, SG, TH, TL, TO, TV, TW, VN, VU, WS"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.86 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "AD, AL, AM, AT, AZ, BA, BE, BG, BY, CH, CY, CZ, DE, DK, EE, ES, FI, FK, FO, FR, GB, GE, GG, GI, GL, GR, HR, HU, IC, IE, IL, IS, IT, JE, KG, KV, KZ, LI, LT, LU, LV, MC, MD, ME, MK, MT, NL, NO, PL, PT, RO, RS, RU, SE, SI, SK, SM, TJ, TM, TR, UA, UZ, VA"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.70 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "AG, AI, AR, AS, AW, BB, BM, BO, BR, BS, BZ, CA, CL, CO, CR, CU, DM, DO, EC, FM, GD, GF, GP, GT, GU, GY, HN, HT, JM, KN, KY, LC, MH, MP, MQ, MS, MX, NI, PA, PE, PR, PW, PY, SR, SV, TC, TT, US, UY, VC, VE, VG, VI, XB, XC, XE, XM, XN, XY"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "1.38 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "All other"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "1.22 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "All other",
+    "Destination Applicable": "AU, BD, BN, BT, CK, CN, FJ, HK, ID, IN, JP, KH, KI, KP, KR, LA, LK, MM, MN, MO, MV, MY, NC, NP, NR, NU, NZ, PF, PG, PH, PK, SB, SG, TH, TL, TO, TV, TW, VN, VU, WS"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.70 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "AD, AL, AM, AT, AZ, BA, BE, BG, BY, CH, CY, CZ, DE, DK, EE, ES, FI, FK, FO, FR, GB, GE, GG, GI, GL, GR, HR, HU, IC, IE, IL, IS, IT, JE, KG, KV, KZ, LI, LT, LU, LV, MC, MD, ME, MK, MT, NL, NO, PL, PT, RO, RS, RU, SE, SI, SK, SM, TJ, TM, TR, UA, UZ, VA"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "1.42 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "AG, AI, AR, AS, AW, BB, BM, BO, BR, BS, BZ, CA, CL, CO, CR, CU, DM, DO, EC, FM, GD, GF, GP, GT, GU, GY, HN, HT, JM, KN, KY, LC, MH, MP, MQ, MS, MX, NI, PA, PE, PR, PW, PY, SR, SV, TC, TT, US, UY, VC, VE, VG, VI, XB, XC, XE, XM, XN, XY"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "0.42 CAD",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": "All other"
+  },
+  {
+    "Name": "DHL EXPRESS POLYBAG",
+    "Description": "Charges apply for all DHL standard packaging items including plastic flyers provided in bulks or stacks.",
+    "Price Mechanism": "For stack of 25 flyers",
+    "Net Charge": "7 CAD",
+    "Products Applicable": "All",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "SHIPMENT VALUE PROTECTION",
+    "Description": "In addition to the standard DHL Express liability, we offer financial protection to our customers against all risks of physical shipment loss or damage, from any external cause. Shipment Insurance can be arranged for express parcels, although some restrictions and limitations may apply. These will depend on the destination and contents of the shipment. DHL’s Shipment Insurance meets the general requirements for loss and damage to goods in transit. Protection is effective from the time DHL Express has control or possession of the shipment until the time of delivery. Physical loss or damage of goods is covered, subject to specific limitations and exclusions.",
+    "Price Mechanism": "% of insured value",
+    "Net Charge": "4.10 CAD or 4.10% of shipment value if higher",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "EXTENDED LIABILITY",
+    "Description": "When sending valuable documents such as passports, visa applications or regulatory certificates, the shipper can extend coverage and compensation in case of loss beyond the standard liability limits as described in Section 6 of our Terms and Conditions. In the event of full or partial loss to a DHL Express document shipment, fixed compensation will be paid regardless of the replacement cost of the document.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "3.95 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CHANGE OF BILLING",
+    "Description": "Applies when a customer requests a change of defined billing information on an already issued invoice, which is not due to DHL Express’ fault & which will result in a reissuing of the invoice. In case of account change, crediting of the old account & debiting of the new account.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "15.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "PRINTED INVOICE",
+    "Description": "A charge applies to every paper invoice provided to a Customer. In lieu of paper invoices, DHL’s online e-billing service is available at no extra charge.",
+    "Price Mechanism": "rate per invoice",
+    "Net Charge": "15.00 CAD",
+    "Products Applicable": "All",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "NEUTRAL DELIVERY",
+    "Description": "An optional delivery service, allowing the shipper or importer to maintain confidentiality over the declared value of the goods. The delivery facility ensures any shipment documentation that might reveal the value of the goods has been removed before delivery.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "20.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "SHIPMENT PREPARATION",
+    "Description": "At shipper’s request a convenient and on-demand service for shipment volumes that require short-term extra resources for their preparation. DHL manages the process of shipment preparation, content selection, labeling & paperwork, and sends the parcels to the addresses provided.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "15.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "DEDICATED PICKUP",
+    "Description": "On shipper’s request, an immediate or non-routine, once-only pickup of a shipment within a normal working day, weekend or a holiday that may involve a specific vehicle such as tail lift truck or more than one courier.",
+    "Price Mechanism": "rate per lb",
+    "Net Charge": "0.34 CAD with minimum of 30.00 CAD",
+    "Products Applicable": "ECONOMY SELECT, EXPRESS BREAKBULK (export), MEDICAL EXPRESS (export), EXPRESS WORLDWIDE, EXPRESS ENVELOPE, EXPRESS 9:00, EXPRESS 10:30, EXPRESS 12:00",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "rate per kg",
+    "Net Charge": "0.75 CAD with minimum of 30.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "",
+    "Destination Applicable": ""
+  },
+  {
+    "Name": "ADULT SIGNATURE",
+    "Description": "DHL will obtain a delivery signature from an adult at the stipulated delivery address. If, for local legislative reasons, proof of the receivers age needs to be verified, DHL may need to request presentation of a valid government-issued personal identification document.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "8.25 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "DIRECT SIGNATURE",
+    "Description": "Upon customer request, DHL will obtain signature from the receiver or a representative at the delivery address. In case no one is at the delivery address, DHL will reattempt delivery. DSR shipments can’t be re-routed, dropped in a post box or left with the neighbor. The receiver is authorized to arrange an alternative delivery time at the same delivery address or to collect the shipment from a DHL owned service point.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "6.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "DEDICATED DELIVERY",
+    "Description": "On customer request, an immediate or non-routine, once-only delivery of a shipment within a normal working day or a holiday that involves a specific vehicle such as tail lift truck or more than one courier.",
+    "Price Mechanism": "rate per lb",
+    "Net Charge": "0.34 CAD with minimum of 30.00 CAD",
+    "Products Applicable": "ECONOMY SELECT, EXPRESS BREAKBULK (export), MEDICAL EXPRESS (export), EXPRESS WORLDWIDE, EXPRESS ENVELOPE, EXPRESS 9:00, EXPRESS 10:30, EXPRESS 12:00",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "rate per kg",
+    "Net Charge": "0.75 CAD with minimum of 30.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "",
+    "Destination Applicable": ""
+  },
+  {
+    "Name": "RESIDENTIAL ADDRESS",
+    "Description": "Customers shipping to a home or private residence can activate specific delivery options by designating the delivery address as residential. For such shipments, DHL will proactively notify the receiver via email or SMS about the shipment’s progress. Receivers can then select the most suitable delivery option via On Demand Delivery.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "4.75 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CHILLED BOX S",
+    "Description": "By contractual agreement, the provision of a small sized Chilled (2 to 8C) shipper box with 7 litre sample capacity. Comprises an EPS insulated box to keep the contents within the stated temperature range for 72hrs.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "12.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CHILLED BOX M",
+    "Description": "By contractual agreement, the provision of a medium sized Chilled (2 to 8C) shipper box with 14 litre sample capacity. Comprises an EPS insulated box to keep the contents within the stated temperature range for 108hrs.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "14.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CHILLED BOX L",
+    "Description": "By contractual agreement, the provision of a large sized Chilled (2 to 8C) shipper box with a 28 litre sample capacity. Comprises an EPS insulated box to keep the contents within the stated temperature range for 96hrs.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "16.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CUSTOMS SERVICES",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": ""
+  },
+  {
+    "Name": "Name",
+    "Description": "Description",
+    "Price Mechanism": "Price Mechanism",
+    "Net Charge": "Net Charge",
+    "Products Applicable": "Products Applicable",
+    "Origin Applicable": "Origin Applicable",
+    "Destination Applicable": "Destination Applicable"
+  },
+  {
+    "Name": "CLEARANCE PROCESSING",
+    "Description": "Applies where additional cost is incurred for importing shipments in alignment with government agency requirements.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "15.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "NON-ROUTINE ENTRY",
+    "Description": "Applies when shipments are subject to non-routine clearance procedures, due to their value, weight and/or commodity as defined by destination Customs Authorities. May also apply in selected countries where DHL is legally obliged to outsource formal clearance entries to a licensed third party broker.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "15.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CUSTOMS CLEARANCE CUSTOMERS WITH DHL BROKERAGE ACCOUNT",
+    "Description": "A service charge is applied and collected on all imports of a non-document shipment for which DHL Express (Canada) prepares a Customs entry. Importers with a DHL Brokerage account on file.",
+    "Price Mechanism": "% of fiscal charges",
+    "Net Charge": "2.75 % with minimum of 12.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CLEARANCE AUTHORIZATION",
+    "Description": "Applies when the designated importer has specifically requested to be contacted by DHL before customs clearance is initiated.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "15.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "MULTILINE ENTRY",
+    "Description": "The clearance of a shipment with multiple commodities or multiple origins for the same commodity. Charges apply when more than 5 lines are recorded on the customs clearance, for example with different commodities or different countries of manufacture.",
+    "Price Mechanism": "rate per line item",
+    "Net Charge": "5.50 CAD, after 3 lines",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CLEARANCE DATA MODIFICATION",
+    "Description": "Surcharge applies in case the customs declared value of a shipment requires modification either before, during or after the customs clearance process.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "75.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "BROKER NOTIFICATION",
+    "Description": "On importer request, DHL will provide the necessary paperwork to the customer’s designated broker to perform the import clearance and resume the delivery to the final destination once the clearance is completed. DHL is subsequently not responsible for the timeliness of the submission to customs or for the release of the shipment.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "15.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CUSTOMS PHYSICAL INTERVENTION",
+    "Description": "The arrangement of a non-routine physical Customs inspection of a shipment involving either a full or partial unload. To include the marking or mutilation of samples.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "30.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "OTHER GOVERNMENT AGENCY",
+    "Description": "At request, DHL will arrange the completion of Veterinary, Health or Phytosanitary controls at the First Point of Entry in a country or a Customs Union, typically required when importing animal products, plants, seeds, or pharmaceutical products. For the US name is Other Government Agency (Border Controls)",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "16.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "PERMITS & LICENCES",
+    "Description": "To accelerate import of selected controlled commodities, such as medical devices, pharmaceuticals, computer monitors, laser devices, cosmetics, eyeglasses, food and food products, DHL is required to file specific information in order to obtain the required import permits or licenses.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "25.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "BONDED STORAGE",
+    "Description": "Storage charges apply when the shipment cannot be released by Customs. Charges take effect three calendar (working) days after the freight arrival date.",
+    "Price Mechanism": "daily rate per shipment and kg",
+    "Net Charge": "15.00 CAD per shipment, 0.75 CAD per kg/lb, after 3 days",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "BONDED TRANSIT",
+    "Description": "On customer’s request, the transit of a shipment under customs bond. Can arise when delivering ship spares to a foreign ship at anchor, aircraft parts to an aircraft on ground or to a customer’s own bonded warehouse. Can apply also when shipments move domestically from/to a Free Trade Zone.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "0.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "TEMPORARY IMPORT EXPORT",
+    "Description": "At Customer’s request, DHL facilitates the temporary export and subsequent re-import of goods from the origin country, or the temporary import and later re-export of goods at the destination. These services are typically provided for purposes such as repairs, testing, exhibitions, or similar activities, and are carried out in compliance with customs regulations through the submission of all required documentation and adherence to the relevant clearance procedures.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "65.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "RELEASE TO BROKER",
+    "Description": "On importers request, the release of a DHL Express shipment to the customers designated customs broker of choice. DHL will  transfer the shipment and necessary documentation from the point of arrival to the brokers location. The broker performs clearance and last mile delivery.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "60.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "EXPORT DECLARATION",
+    "Description": "Applies in countries where an export declaration is required for shipments containing controlled commodities or exceeding a certain value threshold or weight. Where automated export systems are available to the public, shippers may avoid the charge by submitting the export declaration online. In case of IMP billed shipments DHL will submit the export declaration in order to accelerate the export at origin and pass the charge to the payer’s account.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "15.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "PREFERENTIAL ORIGIN",
+    "Description": "On shipper request, the preparation or provision of a Certificate of Origin/Proof of Preference or other similar forms by DHL to certify the goods in a particular export shipment have been produced, manufactured or processed in a particular country allowing preferential rates of duty to be claimed at destination and/or compliance with trade barriers. Common examples are EUR1 and ATR.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "0.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "POST CLEARANCE MODIFICATION",
+    "Description": "DHL can modify the value, commodity, country of manufacture, or terms of trade information after the import clearance process for goods, to correct or elaborate on what was submitted previously to Customs. Modifications are also necessary when import details such as the VAT number are incorrect on the declaration.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "75.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CUSTOMS CLEARANCE CUSTOMERS WITHOUT DHL BROKERAGE ACCOUNT",
+    "Description": "A service charge is applied and collected on all imports of a non-document shipment for which DHL Express (Canada) prepares a Customs entry. Casual importers without DHL Brokerage account on file.",
+    "Price Mechanism": "% of fiscal charges",
+    "Net Charge": "2.75 % with minimum of 18.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "Customs Clearance Report",
+    "Description": "A fee applies for customs clearance reports requested by customers, typically tailor-made and ad-hoc. The agreed fee will depend on the complexity of the report.",
+    "Price Mechanism": "Charge for requested monthly report",
+    "Net Charge": "75 CAD",
+    "Products Applicable": "All",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "SURCHARGES",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": ""
+  },
+  {
+    "Name": "Name",
+    "Description": "Description",
+    "Price Mechanism": "Price Mechanism",
+    "Net Charge": "Net Charge",
+    "Products Applicable": "Products Applicable",
+    "Origin Applicable": "Origin Applicable",
+    "Destination Applicable": "Destination Applicable"
+  },
+  {
+    "Name": "ELEVATED RISK",
+    "Description": "A surcharge is applied when shipping to or importing from a destination country where DHL is operating at elevated risk due to continuous state of war, civil unrest, or continuous threats from terrorism. The list of destination countries in scope is published online as part of the respective surcharge table and updated from time to time.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "35.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "RESTRICTED DESTINATION",
+    "Description": "A surcharge applies when shipping to or importing from a destination country that is subject to specific trade restrictions imposed by the UN Security Council. The list of countries in scope is published online as part of the respective surcharge table.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "35.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "FUEL SURCHARGE",
+    "Description": "The jet fuel surcharge will be based on the daily average spot prices for US Gulf Coast (USGC) kerosene-type jet fuel, as reported by the U.S. Department of Energy between 3rd week release of prior month to 3rd week release of actual month. The diesel fuel surcharge will be based on the daily average spot prices for US Gulf Coast (USGC) Ultra-Low-Sulfur No. 2 Diesel Fuel, as reported by the U.S. Department of Energy between 3rd week release of prior month to 3rd week release of actual month. For example, the daily average price for fuel from 18th of April to 15th of May is used to determine the applicable surcharge in June. The fuel surcharge applies to transportation charges on all services and to the following surcharges (where applicable): Dedicated Delivery, Dedicated Pickup, Demand Surcharge, Elevated Risk, Emergency Situation, Non-Conveyable Piece, Non-Stackable Pallet, Oversize Piece, Overweight Piece, Residential Address, Remote Area Delivery, Remote Area Pickup, Saturday Delivery, Saturday Pickup. DHL reserves the right to change the fuel surcharge index and table with or without notice. Both the amount and duration of the surcharge will be determined at DHL's sole discretion.",
+    "Price Mechanism": "% on transportation and additional charges",
+    "Net Charge": "Pls refer to DHL website for the prevailing Fuel Surcharge.",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "LITHIUM ION PI965",
+    "Description": "A surcharge may apply for the handling and transportation of shipments involving specific types of Lithium batteries compliant with the appropriate IATA Packing Instructions 965, 966 and 969 .",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "80.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "DRY ICE UN1845",
+    "Description": "A surcharge is applied per shipment when the handling and transportation of pieces involves Dry Ice UN1845 used as a freezing agent for non-dangerous goods such as diagnostic specimens.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "5.25 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "LITHIUM ION PI966",
+    "Description": "A surcharge may apply for the handling and transportation of shipments involving specific types of Lithium batteries compliant with the appropriate IATA Packing Instructions 965, 966 and 969 .",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "10.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "FULL DANGEROUS GOODS",
+    "Description": "A surcharge is applied when the handling and transportation of TDI shipments involves substances and commodities classified as fully regulated in accordance with the IATA Dangerous Goods Regulations. DG class 2, 4, 5, 6, 8 and 9 commodities, according to IATA regulations.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "83.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "EXCEPTED QUANTITIES",
+    "Description": "A surcharge is applied per shipment when the handling and transportation of pieces involves substances and commodities that are in Excepted Quantities in compliance with IATA Dangerous Goods Regulations.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "14.50 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "CONSUMER GOODS ID8000",
+    "Description": "A surcharge is applied for shipments containing consumer goods such as perfumes, aftershaves, aerosols, nail varnish and prescription medicines as covered by the IATA ID8000 section and packed  in a form intended for retail sale and shipped to private individuals (B2C).",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "31.50 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "LIMITED QUANTITIES",
+    "Description": "A surcharge is applied per shipment when the ground handling and transportation of shipments involves substances and commodities that are in Limited Quantities. In compliance with ADR regulations and which are restricted from air transportation. Such dangerous goods are restricted to no more than 30kg per piece.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "0.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "LITHIUM METAL PI969",
+    "Description": "A surcharge may apply for the handling and transportation of shipments involving specific types of Lithium batteries compliant with the appropriate IATA Packing Instructions 965, 966 and 969 .",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "0.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "ADDRESS CORRECTION",
+    "Description": "A surcharge is applied when the destination address provided by the Shipper is incomplete, outdated or incorrect and DHL is subsequently unable to deliver the shipment. DHL searches and determines the correct address to complete the delivery.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "17.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "REMOTE AREA PICKUP",
+    "Description": "A surcharge is applied when the pickup location is remote and the transport charges are being billed to the account holder at destination or a third country.",
+    "Price Mechanism": "rate per kg",
+    "Net Charge": "0.60 CAD with minimum of 35.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "REMOTE AREA DELIVERY",
+    "Description": "DHL applies a surcharge per shipment when the delivery destination location is remote. Remote is defined as distant islands and highlands, a postal code, suburb or town that is difficult, inaccessible or infrequently served.",
+    "Price Mechanism": "rate per lb",
+    "Net Charge": "0.30 CAD with minimum of 35.00 CAD",
+    "Products Applicable": "ECONOMY SELECT, EXPRESS BREAKBULK (export), MEDICAL EXPRESS (export), EXPRESS WORLDWIDE, EXPRESS ENVELOPE, EXPRESS 9:00, EXPRESS 10:30, EXPRESS 12:00",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "",
+    "Description": "",
+    "Price Mechanism": "rate per kg",
+    "Net Charge": "0.66 CAD with minimum of 35.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "",
+    "Destination Applicable": ""
+  },
+  {
+    "Name": "DATA ENTRY",
+    "Description": "A surcharge applies if the shipping label is not correctly completed or has not been produced electronically according to DHL standards and therefore requires manual data entry by DHL.",
+    "Price Mechanism": "rate per shipment",
+    "Net Charge": "15.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "OVERSIZE PIECE",
+    "Description": "A fixed surcharge applies to every piece, including a pallet, if its longest side exceeds 100 cm (40 inches) or its second-longest side exceeds 80 cm (30 inches). Does not apply to pieces already subject to Overweight Piece surcharge.",
+    "Price Mechanism": "rate per piece",
+    "Net Charge": "30.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "NON-STACKABLE PALLET",
+    "Description": "A fixed surcharge is applied to every pallet in a shipment that cannot be stacked, either on request of the shipper or by nature of the shape, content or packaging of the goods on the pallet. This surcharge does not apply to pallets below 25kg.",
+    "Price Mechanism": "rate per piece",
+    "Net Charge": "425.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "NON-CONVEYABLE PIECE - IRREGULAR",
+    "Description": "This surcharge applies to any piece within a shipment with a checkpoint remark \"Irregular Piece\". The surcharge does not apply to pieces already subject to Overweight or Oversize Piece surcharge.",
+    "Price Mechanism": "rate per piece",
+    "Net Charge": "30.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "NON-CONVEYABLE PIECE - WEIGHT",
+    "Description": "This surcharge applies to any piece within a shipment with an actual weight between 25-70 kg. The surcharge does not apply to pieces already subject to Overweight or Oversize Piece surcharge.",
+    "Price Mechanism": "rate per piece",
+    "Net Charge": "30.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "OVERWEIGHT PIECE",
+    "Description": "A fixed surcharge is applied to every piece, including a pallet, that exceeds a scale or volumetric weight of 70kg (150 lb).",
+    "Price Mechanism": "rate per piece",
+    "Net Charge": "130.00 CAD",
+    "Products Applicable": "All Products",
+    "Origin Applicable": "All",
+    "Destination Applicable": "All"
+  },
+  {
+    "Name": "Optional Services and Surcharges, including fuel surcharges, will be billed in accordance with DHL’s list of Optional Services and Surcharges in effect at the time the shipment is tendered. DHL’s Optional Services and Surcharges list is available at www.dhl.com and will be updated or supplemented from time to time.",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "",
+    "Products Applicable": "",
+    "Origin Applicable": "",
+    "Destination Applicable": ""
+  },
+  {
+    "Name": "PID code/name: CAD01LDFZ/FSG America_AM TRB_20250801",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "",
+    "Products Applicable": "Ratecard as of: 06-Jan-2026",
+    "Origin Applicable": "",
+    "Destination Applicable": ""
+  },
+  {
+    "Name": "Activation ID: CA100305848-2200676520",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "",
+    "Products Applicable": "TimeStamp/Version: 06-Jan-2026 14:26:30",
+    "Origin Applicable": "",
+    "Destination Applicable": ""
+  },
+  {
+    "Name": "DEMAND SURCHARGE",
+    "Description": "Demand Surcharge applies to shipments during a period of high demand. A period of high demand is determined by DHL at its own discretion but may include a time of high demand for shipping services or a period with high operational cost. Details regarding the application of Demand Surcharges are set forth at mydhl.express.dhl and will be subject to change upon prior notice. More than one Demand Surcharge may apply to single shipment or piece if the shipment or piece meets more than one of the specified criteria for the Demand Surcharge.",
+    "Price Mechanism": "rate per kg/lb",
+    "Net Charge": "Refer to \n\nhttps://mydhl.express.dhl/ca/en/ship/surcharges/demand-surcharge.html",
+    "Products Applicable": "Refer to \n\nhttps://mydhl.express.dhl/ca/en/ship/surcharges/demand-surcharge.html"
+  },
+  {
+    "Name": "=Charges apply in the currency as stated elsewhere in this rate card.",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "",
+    "Products Applicable": ""
+  },
+  {
+    "Name": "=The charge amounts and application dates may change during the demand period. The demand period is determined by DHL. Any change will be subject to prior notice.",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "",
+    "Products Applicable": ""
+  },
+  {
+    "Name": "=Refer to the country specific websites for latest updates.",
+    "Description": "",
+    "Price Mechanism": "",
+    "Net Charge": "",
+    "Products Applicable": ""
+  }
+]
